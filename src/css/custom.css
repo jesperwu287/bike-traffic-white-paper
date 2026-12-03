@@ -191,6 +191,7 @@
 }
 
 .paper-figure figcaption {
+  text-align: center;
   font-family: var(--paper-sans);
   font-size: 0.9rem;
   color: var(--paper-muted);
