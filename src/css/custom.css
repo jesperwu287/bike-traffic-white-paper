@@ -199,3 +199,7 @@
 .paper-figure--wide img {
   width: 560px;
 }
+
+.paper-figure--portrait img {
+  width: 420px;
+}

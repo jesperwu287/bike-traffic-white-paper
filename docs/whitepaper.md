@@ -6,6 +6,8 @@ hide_table_of_contents: true
 description: "A white paper identifying high-risk bike intersections at UCSB and Isla Vista and proposing targeted, low-cost infrastructure fixes: convex mirrors, bicycle traffic signals, and pedestrian islands."
 ---
 
+import Carousel from '@site/src/components/Carousel';
+
 # Decreasing Bike Accidents at UCSB and Isla Vista
 
 <div className="byline">
@@ -43,13 +45,43 @@ The white paper aims to propose solutions that coexist with UCSB's existing effo
 
 UCSB's first bike paths were built in 1966, with much of the campus bike network established by 1978 with the completion of the Storke Tower bike circle. According to a UCSB Planning data book, the 1964 fall quarter had 7,879 students enrolled at UCSB. Today, (as of 2023-2024 statistics) an average of 24,673 students are enrolled at UCSB each quarter with an estimated 14,000 of those students commuting daily on bicycles. Although enrollment has more than tripled, most of UCSB's bike infrastructure still relies on paths built decades ago for a significantly smaller student population. As a result, the existing infrastructure must accommodate far more students than originally designed for.
 
+<figure className="paper-figure paper-figure--portrait">
+
+![Map of the UCSB main campus bike path network, showing primary bike paths, shared paths, roundabouts, bike parking, and walkways where riding is prohibited](/img/campus-bike-map.png)
+
+<figcaption><strong>Figure 1.</strong> The UCSB main campus bike path map. Image credit [1].</figcaption>
+</figure>
+
 UCSB has made efforts to address safety concerns associated with heavy bike traffic. The university works with UCPD to issue citations to students biking on pedestrian walkways and has installed signs indicating where cyclists must dismount and walk their bike to reduce collisions with pedestrians. UCSB also provides a comprehensive guide to biking at UCSB covering safety, campus rules, citations, and other useful resources. Additionally, the Associated Students Bike Shop offers affordable repairs and maintenance resources. However, while these measures help promote bicycle safety and accessibility, they do little to address the congestion and outdated infrastructure themselves.
 
+<Carousel
+  label="Figure 2."
+  caption={'Existing UCSB bike safety resources.'}
+  slides={[
+    {src: '/img/wellbeing-bike-safety.png', alt: 'UCSB Student Wellbeing bike safety web page with sections on hand signals, avoiding distractions, and bike path etiquette', caption: 'UCSB Student Wellbeing bike safety guide. Image credit [4].'},
+    {src: '/img/as-bike-shop.png', alt: 'Exterior of the Associated Students Bike Shop building on campus', caption: 'The Associated Students Bike Shop. Image credit [3].'},
+  ]}
+/>
+
 The Associated Students Bike Committee has made small, but meaningful changes to the bike paths and overall bikeability of campus. These include intersection improvements near HSSB, the Event Center, and SAASB, as well as expanded or upgraded bicycle parking at Physical Sciences Building North, Campbell Hall, Music, Kerr Hall, South Hall, among other locations. However, its list of completed projects shows considerably more improvements to bicycle parking and existing infrastructure rather than construction of new or improved bike routes. One notable addition was the Broida Expressway, completed in 2006, while the Goleta Beach bikeway project improved an existing bike route. Although these developments are valuable, additional bicycle parking does not necessarily improve the ability to travel across campus. The university has focused heavily on accommodating bicycles at their destinations with minimal or comparable improvements to how cyclists get there.
+
+<figure className="paper-figure">
+
+![Grid of completed A.S. Bike Committee projects, including root damage repairs, the Bus Loop bike path, and the Bren and Broida bike lots](/img/as-completed-projects.png)
+
+<figcaption><strong>Figure 3.</strong> A selection of completed A.S. Bike Committee projects, most of which repair existing paths or add bike parking. Image credit [5].</figcaption>
+</figure>
 
 There is also a lack of alternative methods of transportation to UCSB, especially in Isla Vista. Sebastianne Kent mentioned that "when I take the 24x near my house on the edge of Isla Vista to get to work, the bus is so crowded I have to edge to the front before they close the doors on the throng of people they can't possibly accommodate" ([Kent](https://dailynexus.com/2017-05-18/bike-accidents-on-campus-the-unaddressed-epidemic/)). For students who cannot or do not want to bike to school, the only cost free option for them is the public bus. With few buses, they can easily get delayed and crowded, or even at capacity before it even reaches campus. However, this is just to get onto campus, navigating on campus has only two modes of transportation: walking and biking. Biking to campus has the added benefit of being able to ride on campus bike paths to different areas, something commuting to campus via bus, walking, or even driving lacks.
 
 This dependence on bicycles makes the safety of UCSB's bike infrastructure especially important. Seeking to investigate this effect, in January 2024 UCSB's Spatial Pattern Analysis and Research (SPAR) Lab installed a bicycle counter along the El Colegio bike path near San Clemente Villages. In a single day, the counter recorded over 14,900 bicycle trips ([Viefhaus](https://www.sustainability.ucsb.edu/blog/sustainability-scoop/know-you-go-bike-mapping-spar-lab)). Although this number represents trips rather than cyclists, it demonstrates the amount of traffic that can pass through a single section of the bike network.
+
+<figure className="paper-figure">
+
+![Dozens of cyclists and pedestrians crowding a campus bike path between classes](/img/crowded-bike-path.png)
+
+<figcaption><strong>Figure 4.</strong> A crowded UCSB bike path during a class change. Image credit [6].</figcaption>
+</figure>
 
 ## 3. The Scope of the Problem {#scope}
 
@@ -58,6 +90,15 @@ Bicycle accidents are already a documented problem in the surrounding Isla Vista
 The same report identified several intersections that present dangers to cyclists and pedestrians. Pardall Road at Embarcadero del Mar and Embarcadero del Norte were identified in particular, with both intersections being the locations of severe injury collisions. The report also reviewed 57 intersections across Isla Vista, finding only 24 (42%) had traffic controls for north to south traffic (IVCSD). Other dangerous locations included intersections across Camino Pescadero, where offset roads and densely parked vehicles can create confusing turns and reduce visibility. Additionally, the report found most bicycle and pedestrian related collisions occurred between 6 p.m and midnight, demonstrating the importance of visibility and proper lighting at night.
 
 However, official accident statistics likely underestimate the true number of incidents. A 2020 study published in [*Accident Analysis & Prevention*, Fischer et al.](https://www.sciencedirect.com/science/article/abs/pii/S0001457517302920?via%3Dihub) reported that approximately 20% of bicycle crashes are captured in official databases. This leaves a large portion of mostly minor collisions and near misses unaccounted for. To address this issue, UCSB geography professor Trisalyn Nelson developed [Bikemaps.org](http://bikemaps.org), a crowdsourced platform where cyclists are able to report accidents, near misses, and road hazards on an interactive map.
+
+<Carousel
+  label="Figure 5."
+  caption={'Crowdsourced incident reports from Bikemaps.org for UCSB and Isla Vista.'}
+  slides={[
+    {src: '/img/bikemaps-heatmap.png', alt: 'Heat map of Bikemaps.org reports concentrated across Isla Vista and the UCSB campus', caption: 'Heat map of reported incidents. Image credit [2].'},
+    {src: '/img/bikemaps-clusters.png', alt: 'Bikemaps.org map with clustered markers of collisions and near misses around Isla Vista and campus', caption: 'Clustered collision and near-miss reports. Image credit [2].'},
+  ]}
+/>
 
 The underreporting of bicycle accidents makes it difficult to determine which areas of UCSB's bicycle infrastructure needs the most attention. While official accident records can show where serious injuries have occurred, they do not accurately reflect minor injuries or how often cyclists may encounter dangerous situations. For example, an intersection with poor visibility can have many near misses or minor accidents without any reports. This is important when evaluating potential improvements to bike infrastructure, as waiting for serious injuries before making changes exposes people to unnecessary risk.
 
@@ -73,9 +114,9 @@ After distributing the survey, data was analyzed and visualized using Microsoft 
 
 <figure className="paper-figure">
 
-![Stacked bar chart of survey respondents by class and gender: 11 sophomores, 17 juniors, and 19 seniors, with men the majority in every class](/img/respondent-demographics.png)
+![Stacked bar chart of survey respondents by class and gender: 11 sophomores, 17 juniors, and 19 seniors, with men the majority in every class](/img/chart-respondents.png)
 
-<figcaption><strong>Figure 1.</strong> Survey respondents by class standing and gender.</figcaption>
+<figcaption><strong>Figure 6.</strong> Survey respondents by class standing and gender.</figcaption>
 </figure>
 
 Looking at commuting habits, 27 of the 47 respondents (57.4%) reported biking as their primary method of commuting to campus, while 11 (23.4%) walked, 5 (10.6%) drove, 3 (6.4%) used scooters, and 1 (2.1%) took the bus. This distribution is particularly useful for our study, as the majority of respondents regularly use the bike paths and are therefore familiar with the conditions of UCSB's biking infrastructure. Additionally, 39 respondents (83.0%) rated themselves as either intermediate or advanced cyclists, while the remaining 8 identified as beginners or novices. This suggests that most respondents have considerable experience navigating bike paths, so their reported safety concerts are not necessarily the result of inexperience with cycling.
@@ -84,18 +125,18 @@ The survey found that bicycle accidents were relatively common, with nearly half
 
 <figure className="paper-figure">
 
-![Bar chart of bicycle accident types reported by students: other bicycles 13, environmental obstacles 10, pedestrians 5, cars 4](/img/accident-types.png)
+![Bar chart of bicycle accident types reported by students: other bicycles 13, environmental obstacles 10, pedestrians 5, cars 4](/img/chart-accident-types.png)
 
-<figcaption><strong>Figure 2.</strong> Types of bicycle accidents reported by surveyed students.</figcaption>
+<figcaption><strong>Figure 7.</strong> Types of bicycle accidents reported by surveyed students.</figcaption>
 </figure>
 
 Survey responses also revealed differences in perceived safety across campus intersections. The ILP/Library crossing received the highest proportion of unsafe ratings, followed by the SRB roundabout, suggesting that these locations may benefit from prioritized infrastructure improvements.
 
 <figure className="paper-figure">
 
-![Bar chart of the share of students who feel unsafe at campus intersections: ILP/Library Crossing about 37%, SRB Roundabout about 30%, Pardall Tunnel about 23%](/img/perceived-safety.png)
+![Bar chart of the share of students who feel unsafe at campus intersections: ILP/Library Crossing about 37%, SRB Roundabout about 30%, Pardall Tunnel about 23%](/img/chart-perceived-safety.png)
 
-<figcaption><strong>Figure 3.</strong> Percentage of surveyed students who reported feeling unsafe at selected campus intersections.</figcaption>
+<figcaption><strong>Figure 8.</strong> Percentage of surveyed students who reported feeling unsafe at selected campus intersections.</figcaption>
 </figure>
 
 The written responses provided additional insight into why students may feel unsafe at these locations. Several respondents described witnessing collisions at roundabouts and pedestrian crossings, often involving cyclists failing to yield or stopping unexpectedly. One student described witnessing a collision near the ILP where two cyclists were traveling in opposite directions, while another reported seeing cyclists collide when one attempted to exit a roundabout from the inside lane. Other responses mentioned pedestrians being struck by cyclists who were speeding or not paying attention. Although these individual experiences cannot establish the frequency of accidents occurring at particular intersections, they help identify recurring issues involving visibility and unpredictable traffic movements. Combined with the quantitative results, these observations support the need for improvements that address how cyclists and pedestrians interact at intersections rather than focusing exclusively on bicycle path maintenance.
@@ -106,22 +147,48 @@ The written responses provided additional insight into why students may feel uns
 
 Several locations throughout UCSB and Isla Vista have poor visibility, making it difficult for bikers to identify pedestrians, obstacles, and other cyclists. For example, the four-way intersection at the Pardall Tunnel contains multiple blind corners entering Isla Vista, limiting the ability of cyclists exiting the tunnel to anticipate oncoming traffic. These blind spots are substantial, with the tunnel walls blocking visibility of intersecting traffic until only a few feet away. In addition, inadequate lighting along the bike path outside the Student Health Services and Camino Corto at Abrego Road have reduced visibility for bikers commuting at night. These conditions make it increasingly difficult for cyclists to identify hazards and avoid them, increasing the risk of accidents.
 
+<Carousel
+  label="Figure 9."
+  caption={'Locations with poor visibility.'}
+  slides={[
+    {src: '/img/pardall-tunnel.jpg', alt: 'The Pardall Tunnel entrance, with walls and trees blocking the view of crossing traffic', caption: 'The Pardall Tunnel, where walls block the view of intersecting traffic.'},
+    {src: '/img/shs-merge.jpg', alt: 'A shaded bike path merge outside Student Health Services', caption: 'The bike path merge outside Student Health Services.'},
+  ]}
+/>
+
 At intersections like Pardall Road with trees and walls blocking line of sight, convex mirrors can be a simple, cheap, and easy to install solution. The Pedestrian and Bicycle Information Center has attested that there was "a 17% reduction in pedestrian incidents at [convex] mirrored urban crossings". In addition to its effectiveness, some can be purchased for only $170. At such a low price point, convex mirrors are a very reasonable fix for obstructed vision. Additionally, since they can be quickly installed beside the bike path, it avoids any temporary blockages/detours for students during installation. Convex mirrors are a practical, cost effective, and quick method to improve visibility in intersections, allowing bikers to spot hazards or pedestrians to prevent accidents.
 
 <figure className="paper-figure paper-figure--wide">
 
 ![A round convex traffic mirror mounted on a fence, reflecting a cyclist approaching around a corner](/img/convex-mirror.png)
 
-<figcaption><strong>Figure 4.</strong> A convex mirror shows a cyclist approaching from around a blind corner.</figcaption>
+<figcaption><strong>Figure 10.</strong> A convex mirror shows a cyclist approaching from around a blind corner.</figcaption>
 </figure>
 
 ### Infrastructure and Maintenance {#maintenance}
 
 The condition and maintenance of bike paths also contributes to safety concerns in UCSB and Isla Vista. Cracked pavement, potholes, raised tree roots, and deteriorated lane markings create uneven surfaces and make it unsafe for cyclists to navigate. From an observational survey conducted on three college campuses (UCB, UCLA, CSUS), **respondents involved in cycling crashes cited cracked and uneven sidewalks (10.9%), and cracked or uneven roadways contributed to 6.2% of such crashes** [10]. These hazards could cause cyclists to lose control, especially when travelling at high speeds or attempting to pass others. At crossings and roundabouts they can be even more dangerous, increasing the risk of multi-bike accidents in dense areas.
 
+<figure className="paper-figure paper-figure--portrait">
+
+![A campus bike path with long cracks and a patched pothole running through the lane markings](/img/cracked-path.jpg)
+
+<figcaption><strong>Figure 11.</strong> Cracked and uneven pavement on a campus bike path.</figcaption>
+</figure>
+
 ### Traffic Management {#traffic-management}
 
 Roundabouts are where the most bike traffic converges, with 4 different entry points. According to our student survey, roundabouts are among the locations that cyclists felt the least safe, with **14 of 47 respondents (29.78%)** indicating feeling unsafe at the SRB roundabout. One contributing factor is inconsistent adherence to right-of-way rules, when some cyclists fail to yield to bikes already in the roundabout. Outside of roundabouts, many cyclists also do not stop at stop signs for pedestrians, vehicles, or other bicycles. The combination of these factors with high bicycle traffic volume at peak commuting hours creates unpredictable interactions, further increasing the likelihood of collisions.
+
+<Carousel
+  label="Figure 12."
+  caption={'Campus roundabouts.'}
+  slides={[
+    {src: '/img/roundabout-srb.jpg', alt: 'The bike roundabout near the Student Resource Building', caption: 'The Student Resource Building (SRB) roundabout.'},
+    {src: '/img/roundabout-storke.jpg', alt: 'The bike roundabout near Storke Tower', caption: 'The roundabout near Storke Tower.'},
+    {src: '/img/roundabout-old-gym.jpg', alt: 'The bike roundabout near the Old Gym', caption: 'The roundabout near the Old Gym.'},
+  ]}
+/>
 
 A potential solution to improve bicycle safety at UCSB is installation of bicycle traffic lights at high-traffic intersections. Currently, many intersections throughout campus rely on stop signs and right-of-way to regulate traffic, where frequent failure to yield or stop impacts safety and increases traffic. Installing traffic lights at congested intersections would provide more clear instructions for cyclists to adhere to, reducing confusion and collisions.
 
@@ -133,9 +200,25 @@ Although traffic lights would be more expensive to install and maintain than sim
 
 Certain intersections throughout UCSB and Isla Vista have design limitations that create conflicts between pedestrians, vehicles, and cyclists. For example, the intersection of Pardall Road and Camino Pescadero lacks a sidewalk on the north side of the road, forcing pedestrians to either walk along the roadway or cross through active bicycle traffic to reach the sidewalk on the opposite side. Similarly, Picasso Road—at the Camino Del Sur intersection—is misaligned such that bikers that continue down Picasso Road end up in the middle of the intersection. This creates confusion for cyclists and drivers navigating the intersection, who may be startled to find a cyclist emerging from such an unpredictable location. This confusion is furthered by the lack of any signage for the biker to yield to oncoming traffic or to inform the car that a bike could appear. These design limitations highlight the need for more clearly defined and accessible pathways and intersections.
 
+<Carousel
+  label="Figure 13."
+  caption={'Intersections with design limitations.'}
+  slides={[
+    {src: '/img/pardall-pescadero.jpg', alt: 'Pardall Road at Camino Pescadero, with parked cars lining the street', caption: 'Pardall Road at Camino Pescadero.'},
+    {src: '/img/picasso-pescadero.jpg', alt: 'A misaligned curb and crossing on Picasso Road', caption: 'The Picasso Road intersection.'},
+  ]}
+/>
+
 #### Pedestrian Islands {#pedestrian-islands}
 
 An alternative to improving safety from a cyclist standpoint are pedestrian islands, which can better protect pedestrians crossing busy intersections. Pedestrian islands are a safety feature implemented at major roads, where pedestrians have a rest point mid-crossing. These islands are typically shielded by a concrete curb, and are wide enough to fit multiple people. To reduce the amount of time that pedestrians have to wait at these larger lights, they are often placed between the two sides of the road, so that a pedestrian only has to wait for one direction of traffic to stop to reach the island.
+
+<figure className="paper-figure">
+
+![A pedestrian refuge island with a curb and plantings in the middle of a marked crosswalk](/img/pedestrian-island.png)
+
+<figcaption><strong>Figure 14.</strong> A pedestrian refuge island in the middle of a crosswalk. Image credit [8].</figcaption>
+</figure>
 
 During the busiest hours of traffic on campus, it can be daunting to cross any bike path, and waiting for an opening in traffic can take multiple minutes. By adding a safe space for pedestrians to wait after crossing half the street, both commute time and safety can be directly improved. The [D.O.T's Federal Highway Administration](https://highways.dot.gov/safety/pedestrian-bicyclist/background-resources/safety-benefits-raised-medians-and-pedestrian) highlights that pedestrian refuge areas and islands can reduce motor vehicle accidents by 15%, and decrease delays by more than 30% for drivers.
 
