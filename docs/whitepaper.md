@@ -169,6 +169,8 @@ At intersections like Pardall Road with trees and walls blocking line of sight, 
 
 The condition and maintenance of bike paths also contributes to safety concerns in UCSB and Isla Vista. Cracked pavement, potholes, raised tree roots, and deteriorated lane markings create uneven surfaces and make it unsafe for cyclists to navigate. From an observational survey conducted on three college campuses (UCB, UCLA, CSUS), **respondents involved in cycling crashes cited cracked and uneven sidewalks (10.9%), and cracked or uneven roadways contributed to 6.2% of such crashes** [10]. These hazards could cause cyclists to lose control, especially when travelling at high speeds or attempting to pass others. At crossings and roundabouts they can be even more dangerous, increasing the risk of multi-bike accidents in dense areas.
 
+To remedy the hazards posed by existing path conditions, the university could implement routine inspections and repairs for damaged pathways. According to the Bicycle Master Plan from the City of Stockton, annual maintenance costs for shared-use paths would be approximately $13,000 per mile for landscaping, and an additional $28,000 per mile for slurry seal treatments every ten years [11]. Although these costs provide a baseline for budgeting, additional maintenance activities such as lane restriping and sign replacements, would require additional funding. Additionally, maintenance may disrupt the flow of traffic, leading to disruptions to everyday commuters.
+
 <figure className="paper-figure paper-figure--portrait">
 
 ![A campus bike path with long cracks and a patched pothole running through the lane markings](/img/cracked-path.jpg)
@@ -288,24 +290,25 @@ Furthermore, the survey was arranged to avoid order effects, with questions such
 
 [10] Appendix a November 15, 2024 intersection analysis, https://islavistacsd.ca.gov/files/bb5527815/20241115_Isla+Vista+Community+Plan_Appendices.pdf (accessed Nov. 22, 2026).
 
-[11] Loukaitou-Sideris, A., Medury, A., Fink, C., Grembek, O., Shafizadeh, K., Wong, N., & Orrick, P., Crashes on and near College Campuses: A comparative analysis of pedestrian and bicyclist safety: Journal of the American Planning Association: Vol 80, no.3, https://www.tandfonline.com/doi/full/10.1080/01944363.2014.978354 (accessed Nov. 22, 2026).
+[11] City of stockton bicycle master plan, https://cms3.revize.com/revize/stockton/Documents/Services/Public%20Works/Projects%20&%20Studies/Bicycle%20Master%20Plan/Bicycle_Master_Plan_2017-12-05%20(1).pdf (accessed Dec. 3, 2026).
 
-[12] N. Poudel and P. A. Singleton, Bicycle Safety at Roundabouts: A systematic literature review: Transport reviews: Vol 41, no.5, https://www.tandfonline.com/doi/full/10.1080/01441647.2021.1877207 (accessed Nov. 22, 2026).
+[12] Loukaitou-Sideris, A., Medury, A., Fink, C., Grembek, O., Shafizadeh, K., Wong, N., & Orrick, P., Crashes on and near College Campuses: A comparative analysis of pedestrian and bicyclist safety: Journal of the American Planning Association: Vol 80, no.3, https://www.tandfonline.com/doi/full/10.1080/01944363.2014.978354 (accessed Nov. 22, 2026).
 
-[13] Appendix a November 15, 2024 intersection analysis, https://islavistacsd.ca.gov/files/bb5527815/20241115_Isla+Vista+Community+Plan_Appendices.pdf (accessed Nov. 23, 2026).
+[13] N. Poudel and P. A. Singleton, Bicycle Safety at Roundabouts: A systematic literature review: Transport reviews: Vol 41, no.5, https://www.tandfonline.com/doi/full/10.1080/01441647.2021.1877207 (accessed Nov. 22, 2026).
 
-[14] D. Shinar et al., "Under-reporting bicycle accidents to police in the cost TU1101 international survey: Cross-country comparisons and associated factors," *Accident Analysis & Prevention*, vol. 110, pp. 177–186, Jan. 2018. doi:10.1016/j.aap.2017.09.018
+[14] Appendix a November 15, 2024 intersection analysis, https://islavistacsd.ca.gov/files/bb5527815/20241115_Isla+Vista+Community+Plan_Appendices.pdf (accessed Nov. 23, 2026).
 
-[15] R. Hoekstra, "Role of convex mirrors in traffic and road safety: Safetyexpress," SafetyXpress, https://safetyxpress.co.za/the-essential-role-convex-mirrors-in-traffic-road-safety/ (accessed Nov. 22, 2026).
+[15] D. Shinar et al., "Under-reporting bicycle accidents to police in the cost TU1101 international survey: Cross-country comparisons and associated factors," Accident Analysis & Prevention, vol. 110, pp. 177–186, Jan. 2018. doi:10.1016/j.aap.2017.09.018
 
-[16] "Convex traffic mirror - 32" outdoor driveway," Belmont Warehouse, https://belmontwarehouse.com/products/convex-traffic-mirror-32-outdoor-driveway-security-parabolic-safety-mirror-acrylic-blind-spot-miror-for-garage?variant=43250891915473&country=US&currency=USD (accessed Nov. 22, 2026).
+[16] R. Hoekstra, "Role of convex mirrors in traffic and road safety: Safetyexpress," SafetyXpress, https://safetyxpress.co.za/the-essential-role-convex-mirrors-in-traffic-road-safety/ (accessed Nov. 22, 2026).
 
-[17] "Safety benefits of raised medians and pedestrian refuge areas - trifold," Safety Benefits of Raised Medians and Pedestrian Refuge Areas - Trifold | FHWA, https://highways.dot.gov/safety/pedestrian-bicyclist/background-resources/safety-benefits-raised-medians-and-pedestrian (accessed Nov. 22, 2026).
+[17] "Convex traffic mirror - 32" outdoor driveway," Belmont Warehouse, https://belmontwarehouse.com/products/convex-traffic-mirror-32-outdoor-driveway-security-parabolic-safety-mirror-acrylic-blind-spot-miror-for-garage?variant=43250891915473&country=US&currency=USD (accessed Nov. 22, 2026).
 
-[18] Pedestrian Refuge Island Safe Transportation for every pedestrian countermeasure Tech Sheet, https://highways.dot.gov/media/11851 (accessed Nov. 23, 2026).
+[18] "Safety benefits of raised medians and pedestrian refuge areas - trifold," Safety Benefits of Raised Medians and Pedestrian Refuge Areas - Trifold | FHWA, https://highways.dot.gov/safety/pedestrian-bicyclist/background-resources/safety-benefits-raised-medians-and-pedestrian (accessed Nov. 22, 2026).
 
-**Images**
+[19] Pedestrian Refuge Island Safe Transportation for every pedestrian countermeasure Tech Sheet, https://highways.dot.gov/media/11851 (accessed Nov. 23, 2026).
 
+### Images
 [1] "Campus bike map," UCSB Associated Students Bike Committee, https://bikes.as.ucsb.edu/campus-bike-map/ (accessed Nov. 22, 2026).
 
 [2] "Bikemaps," BikeMaps, http://bikemaps.org/ (accessed Nov. 22, 2026).
@@ -320,6 +323,6 @@ Furthermore, the survey was arranged to avoid order effects, with questions such
 
 [7] 1,300 Stockholm Bike Stock Photos - Free & royalty-Free Stock Photos from dreamstime, https://www.dreamstime.com/photos-images/stockholm-bike.html (accessed Nov. 23, 2026).
 
-[8] "Medians and pedestrian refuge islands in urban and suburban areas," Medians and Pedestrian Refuge Islands in Urban and Suburban Areas | FHWA, https://highways.dot.gov/safety/proven-safety-countermeasures/medians-and-pedestrian-refuge-islands-urban-and-suburban-areas (accessed Nov. 22, 2026).
+[8] “Medians and pedestrian refuge islands in urban and suburban areas,” Medians and Pedestrian Refuge Islands in Urban and Suburban Areas | FHWA, https://highways.dot.gov/safety/proven-safety-countermeasures/medians-and-pedestrian-refuge-islands-urban-and-suburban-areas (accessed Nov. 22, 2026). 
 
 </div>
