@@ -1,7 +1,7 @@
 // @ts-check
 /** @type {import('@docusaurus/types').Config} */
 const config = {
-  title: '107T Research Series',
+  title: 'Bike Traffic White Paper',
   tagline: 'Papers on issues of interest to Isla Vista residents',
   favicon: 'img/bike.svg',
 
