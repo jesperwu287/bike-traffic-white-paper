@@ -141,7 +141,7 @@ Survey responses also revealed differences in perceived safety across campus int
 
 The written responses provided additional insight into why students may feel unsafe at these locations. Several respondents described witnessing collisions at roundabouts and pedestrian crossings, often involving cyclists failing to yield or stopping unexpectedly. One student described witnessing a collision near the ILP where two cyclists were traveling in opposite directions, while another reported seeing cyclists collide when one attempted to exit a roundabout from the inside lane. Other responses mentioned pedestrians being struck by cyclists who were speeding or not paying attention. Although these individual experiences cannot establish the frequency of accidents occurring at particular intersections, they help identify recurring issues involving visibility and unpredictable traffic movements. Combined with the quantitative results, these observations support the need for improvements that address how cyclists and pedestrians interact at intersections rather than focusing exclusively on bicycle path maintenance.
 
-## 5. Problem & Solution {#issues}
+## 5. Current Problems & Proposed Solutions {#issues}
 
 ### Poor Visibility {#visibility}
 
