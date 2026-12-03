@@ -174,3 +174,32 @@
   };
   
 
+
+/* Centers each figure and its caption. Figures fill the text column by default. */
+
+.paper-figure {
+  margin: 2rem auto;
+  text-align: center;
+}
+
+.paper-figure img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+}
+
+.paper-figure p {
+  margin-bottom: 0.5rem;
+}
+
+.paper-figure figcaption {
+  font-family: var(--paper-sans);
+  font-size: 0.9rem;
+  color: var(--paper-muted);
+}
+
+/* The convex-mirror photo is square, so cap it so it doesn't dominate the page. Raise this value to make it bigger. */
+
+.paper-figure--wide img {
+  width: 560px;
+}

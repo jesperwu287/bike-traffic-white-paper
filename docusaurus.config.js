@@ -1,9 +1,9 @@
 // @ts-check
 /** @type {import('@docusaurus/types').Config} */
 const config = {
-  title: '107T Poop',
-  tagline: 'Papers on Poop',
-  favicon: 'img/zombie.svg',
+  title: '107T Research Series',
+  tagline: 'Papers on issues of interest to Isla Vista residents',
+  favicon: 'img/bike.svg',
 
   future: {},
 
@@ -41,7 +41,7 @@ const config = {
   themeConfig:
     /** @type {import('@docusaurus/preset-classic').ThemeConfig} */
     ({
-      image: 'img/zombie.svg',
+      image: 'img/bike.svg',
       colorMode: {
         defaultMode: 'light',
         respectPrefersColorScheme: true,
@@ -50,7 +50,7 @@ const config = {
         title: '107T White Paper Series',
         logo: {
           alt: 'Series mark',
-          src: 'img/zombie.svg',
+          src: 'img/bike.svg',
         },
         items: [
           {
@@ -60,7 +60,7 @@ const config = {
             label: 'Table of Contents',
           },
           {
-            href: 'https://github.com/facebook/docusaurus',
+            href: 'https://github.com/jesperwu287/bike-traffic-white-paper',
             label: 'GitHub',
             position: 'right',
           },
