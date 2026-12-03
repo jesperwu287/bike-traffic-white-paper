@@ -83,7 +83,7 @@ This dependence on bicycles makes the safety of UCSB's bike infrastructure espec
 <figcaption><strong>Figure 4.</strong> A crowded UCSB bike path during a class change. Image credit [6].</figcaption>
 </figure>
 
-## 3. The Scope of the Problem {#scope}
+## 3. Accidents & Underreporting {#scope}
 
 Bicycle accidents are already a documented problem in the surrounding Isla Vista community. According to the 2024 Isla Vista Community Mobility Plan, 778 traffic collisions were reported to law enforcement between 2011 and 2021, including collisions with vehicles, pedestrians, and cyclists. Of the bicycle related accidents, 11% resulted in severe injuries, and 63% resulted in other visible injuries (IVCSD). These statistics demonstrate that bicycle accidents can cause serious harm to those involved. However, these numbers represent Isla Vista, which isn't completely representative of UCSB's campus which has different bicycle traffic conditions.
 
@@ -141,7 +141,7 @@ Survey responses also revealed differences in perceived safety across campus int
 
 The written responses provided additional insight into why students may feel unsafe at these locations. Several respondents described witnessing collisions at roundabouts and pedestrian crossings, often involving cyclists failing to yield or stopping unexpectedly. One student described witnessing a collision near the ILP where two cyclists were traveling in opposite directions, while another reported seeing cyclists collide when one attempted to exit a roundabout from the inside lane. Other responses mentioned pedestrians being struck by cyclists who were speeding or not paying attention. Although these individual experiences cannot establish the frequency of accidents occurring at particular intersections, they help identify recurring issues involving visibility and unpredictable traffic movements. Combined with the quantitative results, these observations support the need for improvements that address how cyclists and pedestrians interact at intersections rather than focusing exclusively on bicycle path maintenance.
 
-## 5. Current Issues with UCSB's Bike Infrastructure {#issues}
+## 5. Problem & Solution {#issues}
 
 ### Poor Visibility {#visibility}
 
@@ -232,8 +232,6 @@ Another area of campus that currently lacks true pedestrian islands is the bike 
 
 Adding more pedestrian islands and improving current ones on campus at UCSB offers an elegant solution to bike traffic and accidents with pedestrians on the surface. However, the D.O.T. estimates the average cost of a new construction to be [$13,520](https://highways.dot.gov/media/11851) (or $10 a square foot), a steep price compared to other solutions. Conveniently, both the ILP and Campbell Hall locations already have a widened bike path in place, so costs may be lower than expected, but even the cheapest islands are estimated to cost $2,140, making this solution the most consistently expensive.
 
-## 6. Proposed Solutions to UCSB's Infrastructure {#solutions}
-
 ### Why Intersection Infrastructure Works {#why-intersections}
 
 All of these problems coalesce at intersections- bike paths that are poorly maintained, designed without pedestrians or visibility in mind, and a lack of traffic management are all present at crossings throughout campus. This issue is reflected in the reported accidents across campus on BikeMaps.org, as a vast majority of collisions and near misses are at intersections between bike paths and sidewalks.
@@ -242,7 +240,7 @@ But how can we approach solving this issue? A general lack of study on pedestria
 
 As a result, we have decided to examine recommendations from agencies such as the U.S. Department of Transportation, which focuses on improving shared road design between cars, pedestrians, and cyclists. It is important to note that while their jurisdiction includes multi-use roads such as pedestrian and bike paths, many of their studies and recommendations are targeted for streets where cars are the majority users. While this limits the applicability of their suggestions, bike paths at and around UCSB often share design features with the roads studied. These features include roundabouts, lane merges, yield signs, high traffic flow, major intersections, pile-ups during crashes, and more.
 
-## 7. Conclusion, Call-to-Action, and Final Words {#conclusion}
+## 6. Conclusion, Call-to-Action, and Final Words {#conclusion}
 
 Biking is an essential mode of transportation for UCSB students and Isla Vista residents. However, issues such as limited visibility, inadequate intersection traffic management, and deteriorating bike infrastructure create safety hazards for bikers, pedestrians, and other commuters. These conditions can increase the risk of accidents and collisions, leading to more congestion along high-volume pathways.
 
