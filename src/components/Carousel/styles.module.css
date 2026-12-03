@@ -1,0 +1,84 @@
+.carousel {
+  max-width: 640px;
+}
+
+.viewport {
+  position: relative;
+  background: var(--paper-inset);
+  border-radius: 6px;
+  outline-offset: 3px;
+}
+
+.slide img {
+  display: block;
+  width: 100%;
+  height: 480px;
+  object-fit: contain;
+  margin: 0 auto;
+}
+
+.slideCaption {
+  margin: 0;
+  padding: 0.5rem 3rem 0.75rem;
+  font-family: var(--paper-sans);
+  font-size: 0.9rem;
+  color: var(--paper-ink);
+}
+
+.arrow {
+  position: absolute;
+  top: 240px;
+  transform: translateY(-50%);
+  width: 2.5rem;
+  height: 2.5rem;
+  border: none;
+  border-radius: 50%;
+  background: rgba(0, 0, 0, 0.55);
+  color: #fff;
+  font-size: 1.6rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.arrow:hover {
+  background: rgba(0, 0, 0, 0.75);
+}
+
+.prev {
+  left: 0.5rem;
+}
+
+.next {
+  right: 0.5rem;
+}
+
+.dots {
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+  margin: 0.6rem 0 0.4rem;
+}
+
+.dot {
+  width: 0.6rem;
+  height: 0.6rem;
+  padding: 0;
+  border: none;
+  border-radius: 50%;
+  background: var(--paper-rule);
+  cursor: pointer;
+}
+
+.dotActive {
+  background: var(--ifm-color-primary);
+}
+
+@media (max-width: 600px) {
+  .slide img {
+    height: 300px;
+  }
+
+  .arrow {
+    top: 150px;
+  }
+}

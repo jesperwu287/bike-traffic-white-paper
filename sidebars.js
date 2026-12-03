@@ -2,7 +2,7 @@
 
 // This runs in Node.js - Don't use client-side code here (browser APIs, JSX...)
 
-const PAPER = '/paper/zombie';
+const PAPER = '/paper/bike-safety';
 
 /**
  * Manually built so the left rail doubles as the paper's own table of
@@ -17,8 +17,8 @@ const sidebars = {
   tutorialSidebar: [
     {
       type: 'doc',
-      id: 'zombie',
-      label: 'Defending our Home',
+      id: 'bike-safety',
+      label: 'Decreasing Bike Accidents at UCSB and Isla Vista',
       className: 'sidebar-paper-title',
     },
     {
@@ -26,16 +26,13 @@ const sidebars = {
       value: '<div class="sidebar-contents-label">Contents</div>',
       defaultStyle: true,
     },
-    {type: 'link', label: '1. Executive Summary', href: `${PAPER}#executive`},
-    {
-      type: 'link',
-      label: '2. Two Quotes',
-      href: `${PAPER}#twoquotes`,
-    },
-    {type: 'link', label: '3. A Four-Step Plan', href: `${PAPER}#foursteps`},
-    {type: 'link', label: '4. Cost Analysis', href: `${PAPER}#costs`},
-    {type: 'link', label: '5. Survey', href: `${PAPER}#survey`},
-    {type: 'link', label: '6. Call to Action', href: `${PAPER}#calltoaction`},
+    {type: 'link', label: '1. Introduction', href: `${PAPER}#introduction`},
+    {type: 'link', label: '2. Infrastructure & Growth', href: `${PAPER}#growth`},
+    {type: 'link', label: '3. Scope of the Problem', href: `${PAPER}#scope`},
+    {type: 'link', label: '4. Student Survey', href: `${PAPER}#survey`},
+    {type: 'link', label: '5. Current Issues', href: `${PAPER}#issues`},
+    {type: 'link', label: '6. Proposed Solutions', href: `${PAPER}#solutions`},
+    {type: 'link', label: '7. Conclusion', href: `${PAPER}#conclusion`},
     {
       type: 'link',
       label: 'Appendix A',

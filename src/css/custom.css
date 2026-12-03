@@ -174,3 +174,33 @@
   };
   
 
+
+.paper-figure {
+  margin: 2rem auto;
+  text-align: center;
+}
+
+.paper-figure img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+}
+
+.paper-figure p {
+  margin-bottom: 0.5rem;
+}
+
+.paper-figure figcaption {
+  text-align: center;
+  font-family: var(--paper-sans);
+  font-size: 0.9rem;
+  color: var(--paper-muted);
+}
+
+.paper-figure--wide img {
+  width: 560px;
+}
+
+.paper-figure--portrait img {
+  width: 420px;
+}
