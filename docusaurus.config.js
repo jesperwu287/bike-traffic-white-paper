@@ -47,7 +47,7 @@ const config = {
         respectPrefersColorScheme: true,
       },
       navbar: {
-        title: '107T White Paper Series',
+        title: 'Bike Traffic White Paper',
         logo: {
           alt: 'Series mark',
           src: 'img/bike.svg',
