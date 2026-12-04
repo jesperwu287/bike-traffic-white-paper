@@ -11,7 +11,24 @@ const PAPER = '/paper/bike-safety';
  *
  * Each link's #anchor must match the {#anchor} at the end of a heading
  * in whitepaper.md. If you rename a heading's anchor, change it here too.
+ *
+ * Numbered sections (##) are collapsible groups holding their ### subheadings;
+ * a ### heading with #### subheadings becomes a nested group of its own.
  */
+
+/**
+ * Link to a heading anchor in the paper.
+ * @param {string} label
+ * @param {string} anchor
+ */
+const link = (label, anchor) => ({type: 'link', label, href: `${PAPER}#${anchor}`});
+
+/**
+ * Collapsible group of links.
+ * @param {string} label
+ * @param {object[]} items
+ */
+const group = (label, items) => ({type: 'category', label, collapsed: true, items});
 
 const sidebars = {
   tutorialSidebar: [
@@ -26,12 +43,42 @@ const sidebars = {
       value: '<div class="sidebar-contents-label">Contents</div>',
       defaultStyle: true,
     },
-    {type: 'link', label: '1. Introduction', href: `${PAPER}#introduction`},
-    {type: 'link', label: '2. Infrastructure & Growth', href: `${PAPER}#growth`},
-    {type: 'link', label: '3. Accidents & Underreporting', href: `${PAPER}#scope`},
-    {type: 'link', label: '4. Student Survey', href: `${PAPER}#survey`},
-    {type: 'link', label: '5. Problem & Solution', href: `${PAPER}#issues`},
-    {type: 'link', label: '6. Conclusion', href: `${PAPER}#conclusion`},
+    group('1. Introduction', [
+      link('Background', 'intro-background'),
+      link('The Problem', 'intro-problem'),
+      link('Our Approach', 'intro-approach'),
+      link('Objectives', 'objectives'),
+    ]),
+    group('2. Infrastructure & Growth', [
+      link('Campus Growth', 'campus-growth'),
+      link('Existing University Efforts', 'existing-efforts'),
+      link('Dependence on Bicycles', 'bike-dependence'),
+    ]),
+    group('3. Accidents & Underreporting', [
+      link('Reported Collisions in Isla Vista', 'reported-collisions'),
+      link('High-Risk Intersections', 'high-risk-intersections'),
+      link('Underreporting', 'underreporting'),
+    ]),
+    group('4. Student Survey', [
+      link('Goals', 'survey-goals'),
+      link('Respondent Demographics', 'survey-demographics'),
+      link('Commuting Habits and Experience', 'survey-commuting'),
+      link('Accident Frequency and Types', 'survey-accidents'),
+      link('Perceived Safety by Location', 'survey-perceived-safety'),
+      link('Written Responses', 'survey-written'),
+    ]),
+    group('5. Problems & Solutions', [
+      link('Poor Visibility', 'visibility'),
+      link('Infrastructure and Maintenance', 'maintenance'),
+      link('Traffic Management', 'traffic-management'),
+      link('Road Design', 'road-design'),
+      link('Why Intersection Infrastructure Works', 'why-intersections'),
+    ]),
+    group('6. Conclusion', [
+      link('Summary', 'summary'),
+      link('Recommendations', 'recommendations'),
+      link('Call to Action', 'call-to-action'),
+    ]),
     {
       type: 'link',
       label: 'Appendix A',
