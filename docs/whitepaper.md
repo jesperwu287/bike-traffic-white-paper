@@ -31,7 +31,7 @@ Even with the underreporting, the data collected shows that around 70% of bicycl
 
 ### Our Approach {#intro-approach}
 
-To address these challenges and prevent such injuries, we will propose a set of targeted solutions towards the most particularly dangerous areas at UCSB and IV as seen by survey data and [bikemaps.org](http://bikemaps.org). This paper identifies key problems with existing infrastructure at UCSB and IV: poor visibility at blind corners with unlit paths, deteriorating bike paths, confusing right-of-way rules at roundabouts and intersections, and poorly designed intersections at specific locations such as the SRB roundabout and Pardall Road. Then for each problem, it proposes a targeted solution evaluated on cost, maintainability, ease of installation, and ease of use.
+To address these challenges and prevent such injuries, we will propose a set of targeted solutions towards the most particularly dangerous areas at UCSB and IV as seen by survey data and [bikemaps.org](http://bikemaps.org). This paper identifies key problems with existing infrastructure at UCSB and IV: poor visibility at blind corners with unlit paths, deteriorating bike paths, confusing right-of-way rules at roundabouts and intersections, and poorly designed intersections. It will identify specific locations that exemplify these problems such as the SRB roundabout and Pardall Road. Then for each problem, it proposes a targeted solution evaluated on cost, maintainability, ease of installation, and ease of use.
 
 The white paper aims to propose solutions that coexist with UCSB's existing efforts towards bike safety. UCSB has enacted policy to give citations to cyclists that veer off the bike paths, added more bike parking, created a user friendly website for how to bike safely within campus, and even opened a bike shop for students. While the university's approach is mainly reactive and policy focused, our solutions are much more preventative and infrastructural to fill in the gaps that UCSB has not addressed yet.
 
@@ -39,9 +39,10 @@ The white paper aims to propose solutions that coexist with UCSB's existing effo
 
 | Area of Improvement | Recommended Focus | Expected Benefit |
 | :---- | :---- | :---- |
-| Visibility | Blind corners, obstructed sightlines, insufficient lighting | Improved awareness of oncoming traffic |
-| Traffic Management | Stop signs, yield signs, roundabout navigation | Fewer collisions and slowdowns and intersections |
-| Traffic Separation | Pedestrian and bicycle crossing points | Fewer pedestrian-cyclist collisions |
+| Poor Visibility | Blind corners, obstructed sightlines, insufficient lighting | Improved awareness of oncoming traffic and hazards |
+| Infrastructure and Maintenance | Cracked pavement, potholes, raised tree roots, faded lane markings | Smoother, more predictable riding surfaces |
+| Traffic Management | Right-of-way at roundabouts, stop signs, yield signs | Fewer collisions and slowdowns at intersections |
+| Road Design | Misaligned intersections, lack of sidewalks, pedestrian crossing points | Fewer pedestrian-cyclist collisions |
 | Implementation | Cost, construction, accessibility | More feasible university approval and adoption |
 | Preventative Safety | Incident data, high-risk locations | Earlier identification and preventative measures for hazards |
 
