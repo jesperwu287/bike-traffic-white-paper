@@ -21,7 +21,7 @@ import SideBySide from '@site/src/components/SideBySide';
 
 ### Background {#intro-background}
 
-Every day, tens of thousands of students commute to and from UCSB for their classes. The main way most of the students commute is through biking. The campus of UCSB is teeming with bike paths that allow students to traverse a majority of the school with ease. There are few locations on campus that do not have a bike path next to them, or within a few minutes walk. However, the bike paths these students are taking are decades old. The first ones were built in 1966 and the vast majority of them had already been built by 1978. These bike paths were built with the student population at the time in mind, which has now grown 4 to 6 times greater.
+Every day, tens of thousands of students commute to and from UCSB for their classes. The main way most of the students commute is through biking. The campus of UCSB is teeming with bike paths that allow students to traverse a majority of the school with ease. There are few locations on campus that do not have a bike path next to them, or within a few minutes walk. However, the bike paths these students are taking are decades old. The first ones were built in 1966 and the vast majority of them had already been built by 1978. These bike paths were built with the student population at the time in mind, which has now grown over 3 times greater.
 
 ### The Problem {#intro-problem}
 
@@ -63,13 +63,13 @@ UCSB's first bike paths were built in 1966, with much of the campus bike network
 
 ### Existing University Efforts {#existing-efforts}
 
-UCSB has made efforts to address safety concerns associated with heavy bike traffic. The university works with UCPD to issue citations to students biking on pedestrian walkways and has installed signs indicating where cyclists must dismount and walk their bike to reduce collisions with pedestrians. UCSB also provides a comprehensive guide to biking at UCSB covering safety, campus rules, citations, and other useful resources. Additionally, the Associated Students Bike Shop offers affordable repairs and maintenance resources. However, while these measures help promote bicycle safety and accessibility, they do little to address the congestion and outdated infrastructure themselves.
+UCSB has made efforts to address safety concerns associated with heavy bike traffic. The university works with UCPD to issue citations to students biking on pedestrian walkways and has installed signs indicating where cyclists must dismount and walk their bike to reduce collisions with pedestrians. UCSB also provides a comprehensive guide to biking at UCSB covering safety, campus rules, citations, and other useful resources on its website. Additionally, the Associated Students Bike Shop offers affordable repairs and maintenance resources. However, while these measures help promote bicycle safety and accessibility, they do little to address the congestion and outdated infrastructure themselves.
 
 <SideBySide
   label="Figure 2."
   caption={'Existing UCSB bike safety resources.'}
   images={[
-    {src: '/img/wellbeing-bike-safety.png', alt: 'UCSB Student Wellbeing bike safety web page with sections on hand signals, avoiding distractions, and bike path etiquette', caption: 'UCSB Student Wellbeing bike safety guide. Image credit [4].'},
+    {src: '/img/wellbeing-bike-safety.png', alt: 'UCSB Student Wellbeing bike safety web page with sections on hand signals, avoiding distractions, and bike path etiquette', caption: 'UCSB Student Wellbeing bike safety guide on website. Image credit [4].'},
     {src: '/img/as-bike-shop.png', alt: 'Exterior of the Associated Students Bike Shop building on campus', caption: 'The Associated Students Bike Shop. Image credit [3].'},
   ]}
 />
