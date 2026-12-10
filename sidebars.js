@@ -62,17 +62,17 @@ const sidebars = {
     group('4. Student Survey', [
       link('Goals', 'survey-goals'),
       link('Respondent Demographics', 'survey-demographics'),
-      link('Commuting Habits and Experience', 'survey-commuting'),
+      link('Commuting Habits and Cycling Experience', 'survey-commuting'),
       link('Accident Frequency and Types', 'survey-accidents'),
-      link('Perceived Safety by Location', 'survey-perceived-safety'),
-      link('Written Responses', 'survey-written'),
+      link('Perceived Safety at Campus Intersections', 'survey-perceived-safety'),
+      link('Student Experiences and Observations', 'survey-written'),
     ]),
     group('5. Problems & Solutions', [
+      link('Why Focus on Intersections?', 'why-intersections'),
       link('Poor Visibility', 'visibility'),
-      link('Infrastructure and Maintenance', 'maintenance'),
+      link('Infrastructure Maintenance', 'maintenance'),
       link('Traffic Management', 'traffic-management'),
       link('Road Design', 'road-design'),
-      link('Why Intersection Infrastructure Works', 'why-intersections'),
     ]),
     group('6. Conclusion', [
       link('Summary', 'summary'),
