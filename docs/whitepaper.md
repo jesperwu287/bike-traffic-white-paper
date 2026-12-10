@@ -135,7 +135,7 @@ After distributing the survey, data was analyzed and visualized using Microsoft 
 
 <figure className="paper-figure paper-figure--chart">
 
-![Stacked bar chart of survey respondents by class and gender: 11 sophomores, 17 juniors, and 19 seniors, with men the majority in every class](/img/chart-respondents.png)
+![Stacked bar chart of survey respondents by class and gender: sophomores 23.41%, juniors 36.17%, and seniors 40.43% of respondents, with men the majority in every class](/img/Class%20and%20Gender.png)
 
 <figcaption><strong>Figure 6.</strong> Survey respondents by class standing and gender.</figcaption>
 </figure>
