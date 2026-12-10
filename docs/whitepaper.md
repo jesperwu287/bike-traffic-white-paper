@@ -133,7 +133,7 @@ After identifying issues with campus bike infrastructure, a survey was created a
 
 After distributing the survey, data was analyzed and visualized using Microsoft Excel and Datawrapper. Examining the demographic information collected, out of 47 respondents, a majority were male, and there were no freshman responses. The lack of freshman respondents and male majority highlights a major bias in our data, so the results cannot be generalized to the entire student population at UCSB. However, the opinions and experiences collected can still be used to get an initial grasp of student perspectives on the matter.
 
-<figure className="paper-figure">
+<figure className="paper-figure paper-figure--chart">
 
 ![Stacked bar chart of survey respondents by class and gender: 11 sophomores, 17 juniors, and 19 seniors, with men the majority in every class](/img/chart-respondents.png)
 
@@ -148,7 +148,7 @@ Looking at commuting habits, 27 of the 47 respondents (57.4%) reported biking as
 
 The survey found that bicycle accidents were relatively common, with nearly half of respondents having experienced at least one accident. Bicycle-on-bicycle collisions were the most frequently reported type, followed by accidents involving environmental obstacles.
 
-<figure className="paper-figure">
+<figure className="paper-figure paper-figure--chart">
 
 ![Bar chart of bicycle accident types reported by students: other bicycles 13, environmental obstacles 10, pedestrians 5, cars 4](/img/chart-accident-types.png)
 
@@ -159,7 +159,7 @@ The survey found that bicycle accidents were relatively common, with nearly half
 
 Survey responses also revealed differences in perceived safety across campus intersections. The ILP/Library crossing received the highest proportion of unsafe ratings, followed by the SRB roundabout, suggesting that these locations may benefit from prioritized infrastructure improvements.
 
-<figure className="paper-figure">
+<figure className="paper-figure paper-figure--chart">
 
 ![Bar chart of the share of students who feel unsafe at campus intersections: ILP/Library Crossing about 37%, SRB Roundabout about 30%, Pardall Tunnel about 23%](/img/chart-perceived-safety.png)
 

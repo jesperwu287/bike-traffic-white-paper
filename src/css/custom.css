@@ -207,6 +207,10 @@
   width: 560px;
 }
 
+.paper-figure--chart img {
+  width: 70%;
+}
+
 .paper-figure--portrait img {
   width: 420px;
 }
